@@ -53,11 +53,11 @@
             ) {
                 const destination = new URL(
                     event.data.url,
-                    "https://zoubair.pythonanywhere.com"
+                    "https://zoubair.pythonanywhere.com/"
                 );
 
                 if (destination.origin !==
-                    "https://zoubair.pythonanywhere.com") {
+                    "https://zoubair.pythonanywhere.com/") {
                     return;
                 }
 
